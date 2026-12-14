@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact page for my developer portfolio.">
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Portfolio home">PORTFOLIO<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact me<span class="accent">.</span></h1>
+        <p class="lead">Have a question or want to discuss a project? Use the form below.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-layout">
+      <div class="contact-copy">
+        <h2>I'd like to hear from you.</h2>
+        <p>This is a demonstration contact form for my coursework. It checks the information entered in the browser but does not send or store messages.</p>
+        <div class="contact-detail"><h3>Email</h3><p>Add your preferred contact email, or remove this section.</p></div>
+        <div class="contact-detail"><h3>Availability</h3><p>Open to learning, collaboration and discussing ideas.</p></div>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <span class="field-error" id="email-error"></span>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" required aria-describedby="subject-error">
+          <span class="field-error" id="subject-error"></span>
+        </div>
+        <div class="form-field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="6" required minlength="10" aria-describedby="message-error"></textarea>
+          <span class="field-error" id="message-error"></span>
+        </div>
+        <button class="button button-primary submit-button" type="submit">Check form</button>
+        <p class="form-notice" id="form-status" role="status" aria-live="polite">This form is for demonstration only. It will not send your details.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="current-year"></span> Nicolas Ryfa. 33955702 Student portfolio.</p>
+      <a href="index.html">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>
